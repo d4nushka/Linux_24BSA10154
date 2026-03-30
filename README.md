@@ -47,7 +47,18 @@ This repository contains five Bash scripts demonstrating practical Linux adminis
 ### 5. Open Source Manifesto Generator (`script5.sh`)
 * **Description:** An interactive script that prompts the user for their thoughts on open-source philosophy. It concatenates their inputs into a personalized manifesto and appends the output to a dynamically generated `.txt` file.
 * **Concepts Used:** Interactive `read` prompts, string concatenation, file redirection (`>`), and the `date` command.
-
+  
+![Screenshot 1.0](OPENSOURCE%20-PROJECT/SCRIPT1.0.png)
+![Screenshot 1.1](OPENSOURCE%20-PROJECT/SCRIPT1.1.png)
+![Screenshot 1.2](OPENSOURCE%20-PROJECT/SCRIPT1.2.png)
+![Screenshot 2.0](OPENSOURCE%20-PROJECT/SCRIPT2.0.png)
+![Screenshot 2.1](OPENSOURCE%20-PROJECT/SCRIPT2.1.png)
+![Screenshot 3.0](OPENSOURCE%20-PROJECT/SCRIPT3.0.png)
+![Screenshot 3.1](OPENSOURCE%20-PROJECT/SCRIPT3.1.png)
+![Screenshot 4.0](OPENSOURCE%20-PROJECT/SCRIPT4.0.png)
+![Screenshot 4.1](OPENSOURCE%20-PROJECT/SCRIPT4.1.png)
+![Screenshot 5.0](OPENSOURCE%20-PROJECT/SCRIPT5%2C0.png)
+![Screenshot 5.1](OPENSOURCE%20-PROJECT/SCRIPT5.1.png)
 ---
 
 ## 🚀 Step-by-Step Execution Instructions
@@ -56,6 +67,5 @@ To run these scripts on your local Linux machine, follow these steps:
 
 **Step 1: Clone the repository**
 ```bash
-git clone [https://github.com/](https://github.com/)[Your-GitHub-Username]/oss-audit-[Your-Roll-Number].git
-cd oss-audit-[Your-Roll-Number]
+https://github.com/d4nushka/Linux_24BSA10154
 
